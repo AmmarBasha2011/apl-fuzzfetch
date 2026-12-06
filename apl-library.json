@@ -1,0 +1,20 @@
+{
+  "name": "fuzzfetch",
+  "package": "fuzzfetch",
+  "version": "1.0.0",
+  "title": "مكتبة fuzzfetch — مكتبة fuzzfetch للغة APL للغة APL",
+  "description": "مكتبة fuzzfetch للغة APL. كلمات عربية للغة APL تلف حزمة fuzzfetch.",
+  "entry": "fuzzfetch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fuzzfetch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fuzzfetch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fuzzfetch"
+}
